@@ -128,7 +128,7 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.0
   letter-spacing: -0.012em;
   margin-left: -0.04em; /* optical alignment of the B */
 }
-.hero-role { font-family: var(--display); font-weight: 500; font-size: var(--step-1); color: var(--muted); margin-top: 1rem; }
+.hero-role { font-family: var(--display); font-weight: 500; font-size: var(--step-1); line-height: 1.25; color: var(--muted); margin-top: 1rem; }
 .hero-lede { font-size: clamp(1.3rem, 2.4vw, 1.625rem); line-height: 1.45; max-width: 32ch; margin-top: 2rem; }
 .hero-background { color: var(--muted); max-width: 54ch; margin-top: 1.25rem; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin-top: 2rem; }
