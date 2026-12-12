@@ -23,7 +23,7 @@
             </ul>
           </li>
           <li><a href="#patents">Patents <span class="count" data-count-for="patents">{{ counts.patents }}</span></a></li>
-          <li><a href="#talks">Talks <span class="count" data-count-for="talks">{{ a.talks | length }}</span></a></li>
+          <li><a href="#talks">Talks and workshops <span class="count" data-count-for="talks">{{ a.talks | length }}</span></a></li>
           <li><a href="#media">Media</a></li>
           <li><a href="#service">Memberships and reviewing</a></li>
           <li><a href="#education">Education and awards</a></li>
@@ -73,7 +73,7 @@
         </section>
 
         <section id="talks" class="archive-section archive-sub" data-group="talks">
-          <h2>Talks</h2>
+          <h2>Talks and workshops</h2>
           <ol class="entries">
 {% for t in a.talks %}
             <li class="entry" data-search="{{ search_text(t.title, t.event, t.date) }}">
@@ -85,7 +85,7 @@
             </li>
 {% endfor %}
           </ol>
-          <p class="entries-empty" hidden>No talks match the filter.</p>
+          <p class="entries-empty" hidden>No talks or workshops match the filter.</p>
         </section>
 
         <section id="media" class="archive-section">

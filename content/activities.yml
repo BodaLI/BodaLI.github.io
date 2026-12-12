@@ -1,6 +1,9 @@
 # Everything else on /archive/ besides publications and patents.
 
 talks:
+  - date: "May 2025"
+    title: "Invited expert participant"
+    event: "4th DiGiSect Expert Workshop on Design and Operation of Digitalized Sector-Coupled Energy Systems, OFFIS, Oldenburg"
   - date: "Jul 2024"
     title: "Optimal hourly scheduling of all-electric mine operations considering renewable energy integration"
     event: "33rd European Conference on Operational Research (EURO 2024), Copenhagen"
