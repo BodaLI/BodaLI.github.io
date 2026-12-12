@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+{% block title %}Archive: publications, patents and talks | {{ p.person.name }}{% endblock %}
+{% block description %}Complete list of {{ p.person.name }}'s publications, patents and patent applications, talks, memberships, reviewing and education.{% endblock %}
+{% block main %}
+    <div class="wrap archive-head">
+      <h1 class="archive-title">Archive</h1>
+      <p class="archive-intro">The full record behind the home page: {{ counts.publications }} publications, {{ counts.patents }} patents and published applications, talks, memberships, reviewing and education. Citation metrics are on <a href="{{ p.links[1].url }}">Google Scholar</a>.</p>
+      <div class="filter">
+        <label for="filter">Filter publications, patents and talks</label>
+        <input id="filter" type="search" placeholder="Title, co-author, venue or year" autocomplete="off">
+        <p class="filter-status" id="filter-status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="wrap archive-layout">
+      <nav class="toc" aria-label="Archive sections">
+        <ul>
+          <li><a href="#publications">Publications <span class="count" data-count-for="publications">{{ counts.publications }}</span></a>
+            <ul>
+{% for g in pub_groups %}
+              <li><a href="#{{ g.key }}">{{ g.label }} <span class="count" data-count-for="{{ g.key }}">{{ g["items"] | length }}</span></a></li>
+{% endfor %}
+            </ul>
+          </li>
+          <li><a href="#patents">Patents <span class="count" data-count-for="patents">{{ counts.patents }}</span></a></li>
+          <li><a href="#talks">Talks <span class="count" data-count-for="talks">{{ a.talks | length }}</span></a></li>
+          <li><a href="#media">Media</a></li>
+          <li><a href="#service">Memberships and reviewing</a></li>
+          <li><a href="#education">Education and awards</a></li>
+          <li><a href="#earlier">Research before ABB</a></li>
+        </ul>
+      </nav>
+
+      <div class="archive-body">
+        <section id="publications" class="archive-section" data-group="publications">
+          <h2>Publications</h2>
+{% for g in pub_groups %}
+          <section id="{{ g.key }}" class="archive-sub" data-group="{{ g.key }}">
+            <h3>{{ g.label }}</h3>
+            <ol class="entries">
+{% for x in g["items"] %}
+              <li class="entry" data-search="{{ search_text(x.title, x.title_zh, x.authors, x.venue, x.details, x.year) }}">
+                <span class="entry-year">{{ x.year }}</span>
+                <div class="entry-body">
+                  <p class="entry-title">{{ x.title }}{% if x.title_zh %} <span class="entry-original" lang="zh">{{ x.title_zh }}</span>{% endif %}</p>
+                  <p class="entry-authors"{% if x.lang == 'zh' %} lang="zh"{% endif %}>{{ x.authors | self }}</p>
+                  <p class="entry-venue"><cite>{{ x.venue }}</cite>{% if x.details %}, {{ x.details }}{% endif %}{% if x.lang == 'zh' %}. In Chinese{% endif %}.<span class="entry-links">{% for l in pub_links(x) %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span></p>
+                </div>
+              </li>
+{% endfor %}
+            </ol>
+            <p class="entries-empty" hidden>No {{ g.label | lower }} match the filter.</p>
+          </section>
+{% endfor %}
+        </section>
+
+        <section id="patents" class="archive-section archive-sub" data-group="patents">
+          <h2>Patents and published applications</h2>
+          <p class="section-note">{{ counts.granted }} granted, {{ counts.patents - counts.granted }} published applications. Chinese patents are listed with an English working title; the original title follows.</p>
+          <ol class="entries">
+{% for x in patents %}
+            <li class="entry" data-search="{{ search_text(x.title, x.title_zh, x.inventors, x.office, x.number, x.ref, x.year, x.status) }}">
+              <span class="entry-year">{{ x.year }}</span>
+              <div class="entry-body">
+                <p class="entry-title">{{ x.title }}{% if x.title_zh %} <span class="entry-original" lang="zh">{{ x.title_zh }}</span>{% endif %}</p>
+                <p class="entry-authors"{% if x.title_zh %} lang="zh"{% endif %}>{{ x.inventors | self }}</p>
+                <p class="entry-venue">{{ x.office }}, {{ x.number or x.ref }}. {{ "Granted" if x.status == "granted" else "Published application" }}.{% if patent_link(x) %}<span class="entry-links"><a href="{{ patent_link(x) }}">Google Patents</a></span>{% endif %}</p>
+              </div>
+            </li>
+{% endfor %}
+          </ol>
+          <p class="entries-empty" hidden>No patents match the filter.</p>
+        </section>
+
+        <section id="talks" class="archive-section archive-sub" data-group="talks">
+          <h2>Talks</h2>
+          <ol class="entries">
+{% for t in a.talks %}
+            <li class="entry" data-search="{{ search_text(t.title, t.event, t.date) }}">
+              <span class="entry-year">{{ t.date }}</span>
+              <div class="entry-body">
+                <p class="entry-title">{{ t.title }}</p>
+                <p class="entry-venue">{{ t.event }}</p>
+              </div>
+            </li>
+{% endfor %}
+          </ol>
+          <p class="entries-empty" hidden>No talks match the filter.</p>
+        </section>
+
+        <section id="media" class="archive-section">
+          <h2>Media</h2>
+          <ul class="plain-list">
+{% for m in a.media %}
+            <li><a class="plain-key" href="{{ m.url }}">{{ m.title }}</a> <span class="plain-detail">{{ m.outlet }}</span></li>
+{% endfor %}
+          </ul>
+        </section>
+
+        <section id="service" class="archive-section">
+          <h2>Memberships and reviewing</h2>
+          <ul class="plain-list">
+{% for m in a.memberships %}
+            <li><span class="plain-key">{{ m.name }}</span> <span class="plain-detail">{{ m.detail }}</span></li>
+{% endfor %}
+          </ul>
+          <h3>Peer reviewer</h3>
+          <p class="section-note">Topics: {{ a.reviewing.topics }}</p>
+          <div class="venue-groups">
+{% for g in a.reviewing.venues %}
+            <div>
+              <h4>{{ g.group }}</h4>
+              <ul>
+{% for n in g.names %}
+                <li>{{ n }}</li>
+{% endfor %}
+              </ul>
+            </div>
+{% endfor %}
+          </div>
+        </section>
+
+        <section id="education" class="archive-section">
+          <h2>Education and awards</h2>
+          <ol class="entries">
+{% for e in a.education %}
+            <li class="entry">
+              <span class="entry-year">{{ e.years }}</span>
+              <div class="entry-body">
+                <p class="entry-title">{{ e.degree }}</p>
+                <p class="entry-venue">{{ e.school }}</p>
+                <p class="entry-authors">{{ e.detail }}</p>
+              </div>
+            </li>
+{% endfor %}
+          </ol>
+          <h3>Awards</h3>
+          <ul class="plain-list">
+{% for w in a.awards %}
+            <li><span class="plain-key">{{ w.name }}</span> <span class="plain-detail">{{ w.year }}</span></li>
+{% endfor %}
+          </ul>
+          <h3>Teaching</h3>
+          <ul class="plain-list">
+{% for t in a.teaching %}
+            <li><span class="plain-key">{{ t.name }}</span> <span class="plain-detail">{{ t.years }}</span></li>
+{% endfor %}
+          </ul>
+        </section>
+
+        <section id="earlier" class="archive-section">
+          <h2>Research before ABB</h2>
+          <div class="themes">
+{% for r in a.earlier_research %}
+            <article>
+              <h3>{{ r.title }}</h3>
+              <p class="theme-period">{{ r.period }}</p>
+              <p>{{ r.text }}</p>
+            </article>
+{% endfor %}
+          </div>
+          <h3>Funded research projects, 2016–2022</h3>
+          <ol class="entries">
+{% for f in a.funded_projects %}
+            <li class="entry">
+              <span class="entry-year">{{ f.years }}</span>
+              <div class="entry-body">
+                <p class="entry-title">{{ f.title }}</p>
+                <p class="entry-venue">{{ f.funder }}</p>
+              </div>
+            </li>
+{% endfor %}
+          </ol>
+        </section>
+      </div>
+    </div>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ root }}assets/js/archive.js" defer></script>
+{% endblock %}

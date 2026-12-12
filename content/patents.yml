@@ -1,0 +1,140 @@
+# Patents and published patent applications (shown on /archive/).
+# status: granted | application
+# number: publication number when known (gets a Google Patents link);
+#         otherwise put a plain reference in `ref`, e.g. "Application no. …" (no link).
+# Only list applications that are already published.
+
+- year: 2026
+  title: "Energy-optimized operation of modular industrial plants"
+  inventors: "M. Hoernicke, K. Stark, B. Li"
+  office: "WIPO (PCT)"
+  number: "WO2026077518A1"
+  status: application
+  selected: true
+  context: "International patent application with ABB colleagues."
+
+- year: 2026
+  title: "Dimensioning an electrical power supply system"
+  inventors: "K. Stark, B. Li, M. Hoernicke"
+  office: "WIPO (PCT)"
+  number: "WO2026027173A1"
+  status: application
+  selected: true
+  context: "International patent application with ABB colleagues."
+
+- year: 2025
+  title: "Method and system for assessing load outage loss risk in resilient distribution networks"
+  title_zh: "韧性配电网负荷停运损失风险评估方法及系统"
+  inventors: "闫云琦, 陈颖, 崔正达, 李博达, 王志强, 张翼"
+  office: "China"
+  number: "CN113761460B"
+  status: granted
+
+- year: 2025
+  title: "Optimal configuration method, device, equipment and medium for power-grid cyber-physical systems"
+  title_zh: "电网CPS的优化配置方法、装置、设备和介质"
+  inventors: "陈颖, 李博达, 张翼, 袁沐琛"
+  office: "China"
+  number: "CN113255994B"
+  status: granted
+
+- year: 2025
+  title: "Method and device for resilient restoration of distribution networks with electric buses"
+  title_zh: "含电动公交配电网韧性恢复的方法和装置"
+  inventors: "崔正达, 刁冠勋, 陈颖, 管必萍, 余浩斌, 戴人杰, 卫思明, 李博达"
+  office: "China"
+  number: "CN113675867B"
+  status: granted
+
+- year: 2024
+  title: "Method, device, equipment and medium for estimating the disaster risk of power-grid cyber-physical systems"
+  title_zh: "电网CPS的受灾风险的估测方法、装置、设备和介质"
+  inventors: "陈颖, 李博达, 张翼, 袁沐琛"
+  office: "China"
+  number: "CN113222434B"
+  status: granted
+
+- year: 2024
+  title: "Resilient grid risk assessment method and system based on line power-flow direction optimization"
+  title_zh: "基于线路潮流方向优化的韧性电网风险评估方法及系统"
+  inventors: "闫云琦, 陈颖, 崔正达, 李博达, 王志强, 张翼"
+  office: "China"
+  number: "CN113762748B"
+  status: granted
+
+- year: 2024
+  title: "Method and system for evaluating the disaster resistance of distribution networks"
+  title_zh: "一种评估配电网抗灾能力的方法及系统"
+  inventors: "时珊珊, 周健, 陈颖, 苏运, 魏新迟, 张开宇, 崔正达, 李博达"
+  office: "China"
+  number: "CN114118685B"
+  status: granted
+
+- year: 2024
+  title: "Dynamic post-disaster repair method and system for distribution networks"
+  title_zh: "一种灾后配电网动态抢修方法及系统"
+  inventors: "林志贤, 陈颖, 田启东, 聂欢欢, 林子钊, 何蓝图, 崔正达, 李博达"
+  office: "China"
+  number: "CN113627733B"
+  status: granted
+
+- year: 2024
+  title: "Method and device for simulating and predicting pre-disaster fault scenarios in distribution networks"
+  title_zh: "一种配电网灾前故障场景模拟预测方法及装置"
+  inventors: "林志贤, 崔正达, 田启东, 陈颖, 林子钊, 何蓝图, 李博达"
+  office: "China"
+  number: "CN113627655B"
+  status: granted
+
+- year: 2024
+  title: "Method and device for pre-disaster planning of resilient distribution network restoration"
+  title_zh: "一种配电网韧性恢复灾前预案制定方法及装置"
+  inventors: "崔正达, 刁冠勋, 陈颖, 管必萍, 余浩斌, 戴人杰, 卫思明, 李博达"
+  office: "China"
+  number: "CN113705964B"
+  status: granted
+
+- year: 2023
+  title: "Disaster inference method and system for distribution networks based on a tree-structured Bayesian network"
+  title_zh: "一种基于树形贝叶斯网络的配电网灾情推断方法及系统"
+  inventors: "时珊珊, 周健, 方陈, 陈冉, 熊宇峰, 陈颖, 黄少伟, 陈来军, 李博达"
+  office: "China"
+  number: "CN111144572B"
+  status: granted
+
+- year: 2022
+  title: "Post-disaster power supply restoration method and system for distribution networks"
+  title_zh: "一种配电网灾后供电恢复方法及系统"
+  inventors: "聂欢欢, 陈颖, 关慧哲, 黄少伟, 熊宇峰, 李博达"
+  office: "China"
+  number: "CN112928780B"
+  status: granted
+
+- year: 2022
+  title: "Islanded-grid operation optimization method, device, electronic equipment and storage medium"
+  title_zh: "孤网运行优化方法、装置、电子设备和存储介质"
+  inventors: "关宏, 陈颖, 徐琴, 方陈, 崔正达, 李博达"
+  office: "China"
+  number: "CN114021416A"
+  status: application
+
+- year: 2021
+  title: "Resilience-oriented distribution system restoration method with electric bus dispatch"
+  inventors: "B. Li, Y. Chen, S. Huang, W. Wei"
+  office: "China"
+  ref: "Application no. 202010346450.1"
+  status: granted
+
+- year: 2021
+  title: "Deployment method for high-voltage fault current limiters"
+  inventors: "S. Qiao, W. Mo, Y. Wang, G. Li, L. Zhu, H. Peng, S. Huang, B. Li"
+  office: "China"
+  ref: "Application no. 201910526389.6"
+  status: granted
+
+- year: 2019
+  title: "Nodal vulnerability assessment method and device for power systems"
+  inventors: "B. Li, Y. Chen, S. Huang"
+  office: "China"
+  ref: "Patent no. ZL201810942540.X"
+  status: granted

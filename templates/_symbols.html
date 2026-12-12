@@ -1,0 +1,34 @@
+{# Single-line-diagram symbols for the feeders on the home page.
+   Drawn on a 48 x 56 grid; the lead enters at the top centre (x = 24). #}
+{% macro symbol(name) %}
+<svg class="symbol" viewBox="0 0 48 56" width="48" height="56" aria-hidden="true" focusable="false">
+  <line x1="24" y1="0" x2="24" y2="8"/>
+{% if name == 'converter' %}
+  {# AC/DC converter: box, diagonal, ~ and = #}
+  <rect x="6" y="8" width="36" height="36"/>
+  <line x1="6" y1="44" x2="42" y2="8"/>
+  <path d="M10 19 q3 -4 6 0 t6 0"/>
+  <line x1="28" y1="34" x2="38" y2="34"/>
+  <line x1="28" y1="38" x2="38" y2="38"/>
+  <line x1="24" y1="44" x2="24" y2="56"/>
+{% elif name == 'transformer' %}
+  {# two-winding transformer #}
+  <circle cx="24" cy="19" r="11"/>
+  <circle cx="24" cy="33" r="11"/>
+  <line x1="24" y1="44" x2="24" y2="56"/>
+{% elif name == 'battery' %}
+  {# battery, two cells #}
+  <line x1="24" y1="8" x2="24" y2="16"/>
+  <line x1="10" y1="16" x2="38" y2="16"/>
+  <line x1="17" y1="22" x2="31" y2="22" class="thick"/>
+  <line x1="10" y1="30" x2="38" y2="30"/>
+  <line x1="17" y1="36" x2="31" y2="36" class="thick"/>
+  <line x1="24" y1="36" x2="24" y2="56"/>
+{% elif name == 'scope' %}
+  {# model / signal block #}
+  <rect x="6" y="8" width="36" height="36"/>
+  <path d="M10 26 c3 -12 7 -12 10 0 s7 12 10 0 s5 -9 8 -6"/>
+  <line x1="24" y1="44" x2="24" y2="56"/>
+{% endif %}
+</svg>
+{% endmacro %}

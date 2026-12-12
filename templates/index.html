@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% from "_symbols.html" import symbol %}
+{% block main %}
+    <section class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero-text">
+        <h1 id="hero-name" class="hero-name">{{ p.person.name }}</h1>
+        <p class="hero-role">{{ p.person.role }}</p>
+        <p class="hero-lede">{{ p.hero.lede }}</p>
+        <p class="hero-background">{{ p.hero.background }}</p>
+        <p class="hero-actions">
+          <a class="button" href="mailto:{{ p.person.email }}">Email me</a>
+{% for l in p.links %}
+          <a class="text-link" href="{{ l.url }}" rel="me">{{ l.label }}</a>
+{% endfor %}
+        </p>
+      </div>
+      <picture class="hero-portrait">
+        <source srcset="{{ root }}assets/img/{{ p.person.portrait }}.webp" type="image/webp">
+        <img src="{{ root }}assets/img/{{ p.person.portrait }}.jpg" alt="{{ p.person.portrait_alt }}" width="360" height="360">
+      </picture>
+    </section>
+
+    <section id="work" class="busbar wrap" aria-labelledby="work-title">
+      <h2 id="work-title" class="bus-label">{{ p.focus.bus_label }}</h2>
+      <div class="feeders">
+        <div class="bus" aria-hidden="true"></div>
+        <ul class="feeder-list">
+{% for f in p.focus.areas %}
+          <li class="feeder" style="--i: {{ loop.index0 }}">
+            <span class="feeder-lead" aria-hidden="true"></span>
+            {{ symbol(f.symbol) }}
+            <h3>{{ f.title }}</h3>
+            <p>{{ f.text }}</p>
+          </li>
+{% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band wrap" aria-labelledby="offer-title">
+      <h2 id="offer-title" class="band-title">{{ p.offer.title }}</h2>
+      <dl class="offer">
+{% for o in p.offer["items"] %}
+        <div>
+          <dt>{{ o.title }}</dt>
+          <dd>{{ o.text }}</dd>
+        </div>
+{% endfor %}
+      </dl>
+    </section>
+
+    <section class="band wrap" aria-labelledby="selected-title">
+      <h2 id="selected-title" class="band-title">Selected work</h2>
+      <div>
+        <ul class="selected">
+{% for s in selected %}
+          <li>
+            <span class="selected-year">{{ s.year }}</span>
+            <div>
+              <p class="selected-kind">{{ s.kind }}, {{ s.venue }}</p>
+              <p class="selected-title">{% if s.url %}<a href="{{ s.url }}">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</p>
+              <p class="selected-context">{{ s.context }}</p>
+            </div>
+          </li>
+{% endfor %}
+        </ul>
+        <p class="more">The archive lists all {{ counts.publications }} publications, {{ counts.patents }} patents and applications, talks and reviewing. <a href="{{ root }}archive/">Open the archive</a></p>
+      </div>
+    </section>
+
+    <section id="experience" class="band wrap" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="band-title">Experience</h2>
+      <ol class="timeline">
+{% for e in p.experience %}
+        <li{% if e.current %} class="is-current"{% endif %}>
+          <p class="timeline-dates">{% if e.start == e.end %}{{ e.start }}{% else %}{{ e.start }}–{{ e.end }}{% endif %}</p>
+          <div class="timeline-body">
+            <h3>{{ e.role }}</h3>
+            <p class="timeline-org">{{ e.org }}, {{ e.place }}</p>
+            <p>{{ e.text }}</p>
+          </div>
+        </li>
+{% endfor %}
+      </ol>
+    </section>
+
+    <section id="about" class="band wrap" aria-labelledby="about-title">
+      <h2 id="about-title" class="band-title">{{ p.about.title }}</h2>
+      <div class="about">
+        <picture class="about-photo">
+          <source srcset="{{ root }}assets/img/{{ p.person.photo }}.webp" type="image/webp">
+          <img src="{{ root }}assets/img/{{ p.person.photo }}.jpg" alt="{{ p.person.photo_alt }}" width="558" height="744" loading="lazy">
+        </picture>
+        <div class="about-text">
+{% for para in p.about.paragraphs %}
+          <p>{{ para }}</p>
+{% endfor %}
+          <p class="about-facts">Based in the {{ p.person.location }}. Working languages: {{ p.person.languages }}.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="band wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="band-title">{{ p.contact.title }}</h2>
+      <div class="contact">
+        <p>{{ p.contact.text }}</p>
+        <p class="contact-email"><a href="mailto:{{ p.person.email }}">{{ p.person.email }}</a></p>
+        <ul class="contact-links">
+{% for l in p.links %}
+          <li><a href="{{ l.url }}" rel="me">{{ l.label }}</a></li>
+{% endfor %}
+        </ul>
+      </div>
+    </section>
+{% endblock %}
+{% block scripts %}
+  <script src="{{ root }}assets/js/site.js" defer></script>
+{% endblock %}

@@ -1,0 +1,129 @@
+# Everything else on /archive/ besides publications and patents.
+
+talks:
+  - date: "Jul 2024"
+    title: "Optimal hourly scheduling of all-electric mine operations considering renewable energy integration"
+    event: "33rd European Conference on Operational Research (EURO 2024), Copenhagen"
+  - date: "Feb 2023"
+    title: "Application of mobile energy carriers in the resilience enhancement of urban energy systems"
+    event: "Invited talk, China Agricultural University, Beijing (host: Prof. Lu Zhang)"
+  - date: "Oct 2021"
+    title: "The application of mobile energy carriers in resilience enhancement of modern urban energy systems"
+    event: "Invited talk, Digital Power System Lab, Department of Electrical Engineering, Tsinghua University"
+
+media:
+  - title: "Empowering innovation: Boda's path with ABB"
+    outlet: "ABB Careers, employee story"
+    url: "https://careers.abb/global/en/story-boda"
+
+memberships:
+  - name: "CIGRE Working Group C1.59, Power–heat sector integration"
+    detail: "Member, since 2026"
+  - name: "IEEE"
+    detail: "Member"
+
+reviewing:
+  topics: >-
+    Optimal operation of modern power systems, multi-sector coupled energy
+    systems, resilience of interdependent infrastructures, and AI in energy
+    systems.
+  venues:
+    - group: "IEEE"
+      names:
+        - "IEEE Transactions on Smart Grid"
+        - "IEEE Transactions on Power Systems"
+        - "IEEE Transactions on Sustainable Energy"
+        - "IEEE Transactions on Transportation Electrification"
+        - "IEEE Systems Journal"
+        - "IEEE Access"
+    - group: "IET"
+      names:
+        - "IET Generation, Transmission & Distribution"
+        - "IET Renewable Power Generation"
+        - "IET Smart Grid"
+        - "The Journal of Engineering"
+    - group: "Elsevier and Springer"
+      names:
+        - "Electric Power Systems Research"
+        - "International Journal of Hydrogen Energy"
+        - "Sustainable Computing: Informatics and Systems"
+        - "Journal of Modern Power Systems and Clean Energy"
+    - group: "Conferences"
+      names:
+        - "22nd Power Systems Computation Conference (PSCC 2022)"
+
+education:
+  - years: "2017–2022"
+    degree: "PhD in Electrical Engineering"
+    school: "Tsinghua University, Beijing"
+    detail: "Thesis: Application of mobile energy carriers in the resilience enhancement of urban energy systems. Advisor: Prof. Qiang Lu."
+  - years: "2013–2017"
+    degree: "BSc in Electrical Engineering"
+    school: "Xi'an Jiaotong University, Xi'an"
+    detail: "Ranked 1st of 318. Thesis: False data injection attacks on power system state estimation. Advisor: Prof. Tao Ding."
+
+awards:
+  - year: "2021"
+    name: "First-Class Comprehensive Excellence Scholarship, Tsinghua University"
+  - year: "2017"
+    name: "Outstanding Graduate, Xi'an Jiaotong University"
+  - year: "2015–2016"
+    name: "China National Scholarship"
+  - year: "2014–2016"
+    name: "Merit Student, Xi'an Jiaotong University"
+
+teaching:
+  - years: "Autumn 2018, Autumn 2019"
+    name: "Teaching assistant, Computer Programming (C language), Tsinghua University"
+
+# Short summaries of the research before ABB, taken from the old homepage.
+earlier_research:
+  - title: "Security of cyber-physical power systems"
+    period: "Undergraduate and PhD"
+    text: >-
+      Detecting false data injection attacks on state estimation by exploiting
+      their sparse, low-rank structure and the spatial and temporal correlation
+      of measurements, and using game theory to model how attacks spread and
+      how operators should defend.
+  - title: "Resilience of urban energy systems"
+    period: "PhD, Tsinghua University"
+    text: >-
+      Bayesian network models that predict storm-induced outages in distribution
+      grids, and the use of mobile energy carriers (electric buses, LNG tube
+      trailers, mobile generators) to restore power, heat and gas after a
+      disaster.
+  - title: "Coordination of smart converters"
+    period: "Postdoc, KTH"
+    text: >-
+      At KTH: machine learning-assisted distributed optimization so that large
+      numbers of inverters can provide volt-VAR support to distribution grids
+      with limited communication.
+
+funded_projects:
+  - years: "2021"
+    title: "Resilience improvement technology for integrated energy distribution systems"
+    funder: "State Grid Corporation of China"
+  - years: "2020–2021"
+    title: "Key technologies for 100% clean power and high-reliability supply at the Winter Olympics"
+    funder: "National Key R&D Program of China"
+  - years: "2020–2021"
+    title: "Emergency power supply from mobile energy carriers for resilient distribution networks"
+    funder: "State Grid Shanghai Municipal Electric Power Company"
+  - years: "2019–2020"
+    title: "Urban distribution network resilience based on microgrid formation"
+    funder: "State Grid Shanghai Electric Power Research Institute"
+  - years: "2018–2021"
+    title: "Key technologies and demonstration of resilient distribution networks"
+    funder: "China Southern Power Grid"
+  - years: "2018–2021"
+    title: "Economical extra-high-voltage AC fault current limiter"
+    funder: "National Key R&D Program of China"
+  - years: "2018–2019"
+    title: "Distribution network restoration and resource dispatch under extreme disasters"
+    funder: "State Grid Fujian Electric Power Research Institute"
+  - years: "2017–2021"
+    title: "Analysis and control of cyber-physical power systems"
+    funder: "National Key R&D Program of China"
+  - years: "2016–2018"
+    title: "Meteorological disaster early warning for power grids"
+    funder: "Science and Technology Department of Qinghai Province"

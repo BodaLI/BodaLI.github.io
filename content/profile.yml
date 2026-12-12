@@ -1,0 +1,151 @@
+# Everything on the home page comes from this file.
+# Keep it public: only facts already visible on LinkedIn, Google Scholar,
+# ABB's own publications or granted/published patents.
+
+site:
+  url: "https://bodali.github.io"
+  title: "Boda Li | Senior Technical Advisor, ABB Electrification"
+  description: >-
+    Boda Li works between R&D and business at ABB Electrification Smart Power:
+    data center power, industrial microgrids, energy storage and sector coupling.
+  domain: ""                               # custom domain, e.g. "bodali.com"; leave empty if none
+
+person:
+  name: "Boda Li"
+  role: "Senior Technical Advisor, ABB Electrification Smart Power"
+  location: "Rhine-Neckar region, Germany"
+  email: "davidlee95th@gmail.com"
+  languages: "English, Chinese"
+  portrait: "boda-li-portrait"
+  portrait_alt: "Portrait of Boda Li"
+  photo: "boda-li-madrid"
+  photo_alt: "Boda Li standing in front of a palace façade on a sunny day"
+
+links:
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/in/boda-li-5a2302117"
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=LKUmbO8AAAAJ&hl=en"
+
+hero:
+  lede: >-
+    I work between R&D and business. I follow new power technologies from
+    ABB's research centers into products, and help engineering and business
+    teams decide what to build next.
+  background: >-
+    My background is power systems: four years of industrial research at ABB
+    on microgrids, energy storage and sector coupling, a postdoc at KTH, and a
+    PhD in Electrical Engineering from Tsinghua University.
+
+# The four "feeders" hanging off the busbar on the home page.
+# symbol: converter | transformer | battery | scope
+focus:
+  bus_label: "What I work on"
+  areas:
+    - title: "Data center power"
+      symbol: converter
+      text: >-
+        AI racks can change their power draw within milliseconds. I work on DC
+        power architectures for data centers and on coordinating batteries and
+        supercapacitors so the grid sees a steady load.
+    - title: "Industrial microgrids"
+      symbol: transformer
+      text: >-
+        Medium-voltage grids for mines, hydrogen plants and process industry:
+        first-pass design when a customer first asks, battery and cable sizing,
+        and small-signal stability checks for engineering teams.
+    - title: "Storage and sector coupling"
+      symbol: battery
+      text: >-
+        Sizing and running batteries, heat storage and hydrogen assets against
+        both investment and operating cost, with battery wear built into the
+        energy management.
+    - title: "AI for engineering"
+      symbol: scope
+      text: >-
+        Agentic AI that makes simulation and optimization models usable by
+        engineers who are not modelling specialists.
+
+offer:
+  title: "Where I can help"
+  items:
+    - title: "Technology scouting"
+      text: >-
+        Benchmarking power electronics, storage and grid technologies, including
+        research and patents published in Chinese.
+    - title: "From prototype to product"
+      text: >-
+        Turning research results into requirements, test cases and decisions a
+        product team can act on.
+    - title: "Academic partnerships"
+      text: >-
+        Joint projects with universities, student theses and public funding
+        calls in energy and electrification.
+
+experience:
+  - start: "2026"
+    end: "now"
+    role: "Senior Technical Advisor"
+    org: "ABB Electrification Smart Power, Innovation & Common Modules"
+    place: "Heidelberg"
+    text: >-
+      Interface between R&D and business: technology scouting, roadmapping and
+      the transfer of research results into Smart Power products.
+    current: true
+  - start: "2026"
+    end: "2026"
+    role: "Senior Scientist"
+    org: "ABB Corporate Research Center Germany"
+    place: "Mannheim"
+    text: >-
+      Optimal operation and control of power grids and energy storage, with a
+      focus on power for AI data centers. Work package lead for hybrid energy
+      storage control.
+  - start: "2022"
+    end: "2026"
+    role: "Research Scientist"
+    org: "ABB Corporate Research Center Germany"
+    place: "Mannheim"
+    text: >-
+      Applied optimization for energy systems and process industries: microgrid
+      design for mining, sizing of hydrogen and sector-coupled plants, stability
+      of industrial grids and battery energy management, with results handed
+      over to ABB business units.
+  - start: "2022"
+    end: "2022"
+    role: "Postdoctoral Researcher"
+    org: "KTH Royal Institute of Technology"
+    place: "Stockholm"
+    text: >-
+      Coordination and control of smart converters in distribution grids, with
+      Prof. Qianwen Xu.
+  - start: "2017"
+    end: "2022"
+    role: "PhD in Electrical Engineering"
+    org: "Tsinghua University"
+    place: "Beijing"
+    text: >-
+      Resilience of urban energy systems using mobile energy carriers such as
+      electric buses and LNG trailers. Advisor: Prof. Qiang Lu.
+  - start: "2013"
+    end: "2017"
+    role: "BSc in Electrical Engineering"
+    org: "Xi'an Jiaotong University"
+    place: "Xi'an"
+    text: "Graduated first of 318 in my year."
+
+about:
+  title: "About"
+  paragraphs:
+    - >-
+      My PhD work modelled how distribution grids fail in storms, and how
+      electric buses and mobile generators can bring power back afterwards.
+    - >-
+      At ABB I moved closer to products: designing microgrids for mines, sizing
+      hydrogen plants, and handing tools over to the business units that use
+      them. Today most of my work is translating between research teams and the
+      people who build and sell ABB's power products.
+
+contact:
+  title: "Contact"
+  text: "Email is the quickest way to reach me. I am also on LinkedIn."

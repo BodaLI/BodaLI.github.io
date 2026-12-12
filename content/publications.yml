@@ -1,0 +1,247 @@
+# Full publication list (shown on /archive/).
+# type: journal | chapter | conference | magazine
+# Optional: doi, url, arxiv, title_zh (original Chinese title), lang: zh,
+#           selected: true (also shown under "Selected work" on the home page),
+#           context (one line shown on the home page for selected items).
+# Entries without doi/url get a "Find on Scholar" link automatically.
+# Source of truth: Google Scholar, user=LKUmbO8AAAAJ (checked Dec 2026).
+
+- type: magazine
+  year: 2024
+  title: "Greener grids: Mastering complexity with automated grid design and analysis"
+  authors: "B. Li, C. Song, T. Loss, M. Biskoping, J. Schlake, M. Sharifi, F. Ljungberg, S. Thorburn, N. Beutler"
+  venue: "ABB Review"
+  details: "no. 03/2024, pp. 193–197"
+  url: "https://www.abb.com/global/en/company/innovation/news/greener-grids"
+  selected: true
+  context: "An automated framework that lays out industrial grids from cost and carbon targets and checks them with transient simulation, for mining, marine, ports and hydrogen plants. Lead author."
+
+# ---------------------------------------------------------------- journals
+- type: journal
+  year: 2024
+  title: "A machine learning-assisted distributed optimization method for inverter-based volt-VAR control in active distribution networks"
+  authors: "B. Li, Q. Xu"
+  venue: "IEEE Transactions on Power Systems"
+  details: "vol. 39, no. 2, pp. 2668–2681"
+
+- type: journal
+  year: 2024
+  title: "A mixed-integer approximation of robust optimization problems with mixed-integer adjustments"
+  authors: "J. Kronqvist, B. Li, J. Rolfes"
+  venue: "Optimization and Engineering"
+  details: "vol. 25, no. 3, pp. 1271–1296"
+  arxiv: "2302.13962"
+
+- type: journal
+  year: 2024
+  title: "The design of by-product hydrogen supply chain considering large-scale storage and chemical plants: A game theory perspective"
+  authors: "Q. Cao, B. Li, M. Jia, C. Shen, N. Wang"
+  venue: "CSEE Journal of Power and Energy Systems"
+
+- type: journal
+  year: 2023
+  title: "Multi-stage robust dispatch considering demand response under decision-dependent uncertainty"
+  authors: "Y. Su, F. Liu, Z. Wang, Y. Zhang, B. Li, Y. Chen"
+  venue: "IEEE Transactions on Smart Grid"
+  details: "vol. 14, no. 4, pp. 2786–2797"
+
+- type: journal
+  year: 2022
+  title: "Online coordination of LNG tube trailer dispatch and resilience restoration of integrated power-gas distribution systems"
+  authors: "B. Li, Y. Chen, W. Wei, Z. Wang, S. Mei"
+  venue: "IEEE Transactions on Smart Grid"
+  details: "vol. 13, no. 3, pp. 1938–1951"
+  doi: "10.1109/TSG.2022.3141548"
+
+- type: journal
+  year: 2022
+  title: "Enhancing resilience of emergency heat and power supply via deployment of LNG tube trailers: A mean-risk optimization approach"
+  authors: "B. Li, Y. Chen, W. Wei, Y. Hou, S. Mei"
+  venue: "Applied Energy"
+  details: "vol. 318, 119204"
+  doi: "10.1016/j.apenergy.2022.119204"
+
+- type: journal
+  year: 2022
+  title: "Preallocation of electric buses for resilient restoration of distribution network: A data-driven robust stochastic optimization method"
+  authors: "B. Li, Y. Chen, W. Wei, S. Mei, Y. Hou, S. Shi"
+  venue: "IEEE Systems Journal"
+  details: "vol. 16, no. 2, pp. 2753–2764"
+  doi: "10.1109/JSYST.2021.3123623"
+
+- type: journal
+  year: 2022
+  title: "Cyber-physical coordinated risk mitigation in smart grids based on attack-defense game"
+  authors: "Z. Zhang, S. Huang, Y. Chen, B. Li, S. Mei"
+  venue: "IEEE Transactions on Power Systems"
+  details: "vol. 37, no. 1, pp. 530–542"
+
+- type: journal
+  year: 2022
+  title: "Diversified software deployment for long-term risk mitigation in cyber-physical power systems"
+  authors: "Z. Zhang, S. Huang, R. Yao, Y. Chen, B. Li, S. Mei"
+  venue: "IEEE Transactions on Power Systems"
+  details: "vol. 37, no. 1, pp. 377–387"
+
+- type: journal
+  year: 2022
+  title: "Optimal planning of mobile emergency generators of resilient distribution system"
+  authors: "M. Yuan, Y. Chen, B. Li, S. Shi"
+  venue: "Energy Reports"
+  details: "vol. 8, pp. 1404–1413"
+
+- type: journal
+  year: 2022
+  lang: zh
+  title: "Review of coordinated resilience enhancement methods for electrified transportation and urban power grids"
+  title_zh: "电气化交通和城市电网协同韧性提升方法综述"
+  authors: "时珊珊, 崔正达, 陈颖, 李博达, 肖谭南, 周健"
+  venue: "Advanced Technology of Electrical Engineering and Energy (电工电能新技术)"
+  details: "vol. 41, no. 3, pp. 43–54"
+
+- type: journal
+  year: 2021
+  title: "Resilient restoration of distribution systems in coordination with electric bus scheduling"
+  authors: "B. Li, Y. Chen, W. Wei, S. Huang, S. Mei"
+  venue: "IEEE Transactions on Smart Grid"
+  details: "vol. 12, no. 4, pp. 3314–3325"
+
+- type: journal
+  year: 2021
+  title: "Routing and scheduling of electric buses for resilient restoration of distribution system"
+  authors: "B. Li, Y. Chen, W. Wei, S. Huang, Y. Xiong, S. Mei, Y. Hou"
+  venue: "IEEE Transactions on Transportation Electrification"
+  details: "vol. 7, no. 4, pp. 2414–2428"
+
+- type: journal
+  year: 2021
+  lang: zh
+  title: "Distribution network reconfiguration method considering availability of distribution terminal functions during typhoon disaster"
+  title_zh: "台风期间考虑配电终端功能可用性的配电网重构方法"
+  authors: "李博达, 熊宇峰, 任正伟, 陈颖, 张璐"
+  venue: "Automation of Electric Power Systems (电力系统自动化)"
+  details: "vol. 45, no. 4, pp. 38–44"
+
+- type: journal
+  year: 2020
+  lang: zh
+  title: "A quick disaster inference in power distribution network based on tree-like Bayesian network"
+  title_zh: "基于树形贝叶斯网络的配电网快速灾情推断"
+  authors: "熊宇峰, 周刚, 陈颖, 陈来军, 张明龙, 李博达"
+  venue: "Power System Technology (电网技术)"
+  details: "vol. 44, no. 6, pp. 2222–2228"
+
+- type: journal
+  year: 2019
+  title: "Detecting false data injection attacks against power system state estimation with fast go-decomposition approach"
+  authors: "B. Li, T. Ding, C. Huang, J. Zhao, Y. Yang, Y. Chen"
+  venue: "IEEE Transactions on Industrial Informatics"
+  details: "vol. 15, no. 5, pp. 2892–2904"
+
+- type: journal
+  year: 2019
+  title: "Graphical evolutionary game model of virus-based intrusion to power system for long-term cyber-security risk evaluation"
+  authors: "B. Li, Y. Chen, S. Huang, R. Yao, Y. Xia, S. Mei"
+  venue: "IEEE Access"
+  details: "vol. 7, pp. 178605–178617"
+
+- type: journal
+  year: 2019
+  lang: zh
+  title: "Bayesian network modeling and power outage probability prediction for large-scale outages in distribution networks under extreme weather"
+  title_zh: "极端气象条件下配电网大范围停电贝叶斯网络建模和停电概率预测方法"
+  authors: "陈颖, 刘冰倩, 朱淑娟, 李博达, 李俊均"
+  venue: "Distribution & Utilization (供用电)"
+  details: "vol. 36, no. 7, pp. 30–34"
+
+# ---------------------------------------------------------------- book chapter
+- type: chapter
+  year: 2025
+  title: "Resilience of interdependent infrastructures"
+  authors: "B. Li, M. Li, W. Wei, S. Mei"
+  venue: "Power Grid Resilience: Theory and Applications (J. Wang, ed.), Springer"
+  details: "pp. 459–521"
+  doi: "10.1007/978-3-031-73978-1_11"
+  selected: true
+  context: "Book chapter on the resilience of coupled infrastructure networks."
+
+# ---------------------------------------------------------------- conferences
+- type: conference
+  year: 2025
+  title: "PreFEED analysis for battery and grid design in industrial microgrids – a mining use case"
+  authors: "T. Loss, B. Primas, B. Li, S. Thorburn"
+  venue: "24th Wind & Solar Integration Workshop (WISO 2025)"
+  details: "pp. 896–903"
+  selected: true
+  context: "Battery and grid sizing for a mining microgrid at the pre-FEED stage, before detailed engineering starts."
+
+- type: conference
+  year: 2025
+  title: "Investment planning for sector coupling plants using holistic LCC optimization including empirical cost functions"
+  authors: "G. Gutermuth, B. Li, B. Primas"
+  venue: "9th International Conference on Environment Friendly Energies and Applications (EFEA 2025)"
+  selected: true
+  context: "Investment planning for sector-coupling plants by optimizing life-cycle cost, using empirical cost functions."
+
+- type: conference
+  year: 2024
+  title: "Optimal hourly scheduling of all-electric mine operations considering renewable energy integration"
+  authors: "B. Li, A. Hajji, D. Valencia, C. Song"
+  venue: "Automation 2024: AI beats Automation? (VDI-Berichte 2437), VDI Wissensforum"
+  details: "pp. 841–854"
+
+- type: conference
+  year: 2024
+  title: "Alternating mixed-integer programming and neural network training for approximating stochastic two-stage problems"
+  authors: "J. Kronqvist, B. Li, J. Rolfes, S. Zhao"
+  venue: "Machine Learning, Optimization, and Data Science (LOD 2023), Lecture Notes in Computer Science, vol. 14506, Springer"
+  arxiv: "2305.06785"
+
+- type: conference
+  year: 2023
+  title: "Multiple system function supports with inverter-dominated virtual power plant"
+  authors: "B. Li, Q. Xu"
+  venue: "2023 IEEE Power & Energy Society General Meeting (PESGM)"
+  details: "pp. 1–5"
+
+- type: conference
+  year: 2022
+  title: "Lease contract design for electric bus-assisted distribution system resilience enhancement"
+  authors: "Z. Cui, B. Li, Y. Chen, R. Dai, S. Wei"
+  venue: "2022 IEEE Power & Energy Society General Meeting (PESGM)"
+  details: "pp. 1–5"
+
+- type: conference
+  year: 2021
+  title: "Optimal sizing of city photovoltaic-storage-charging system based on coalitional game theory"
+  authors: "M. Cheng, S. Huang, B. Li, Z. Yang"
+  venue: "2021 International Conference on Power System Technology (POWERCON)"
+  details: "pp. 388–394"
+
+- type: conference
+  year: 2020
+  title: "A Bayesian network model for predicting outages of distribution system caused by hurricanes"
+  authors: "B. Li, Y. Chen, S. Huang, H. Guan, Y. Xiong, S. Mei"
+  venue: "2020 IEEE Power & Energy Society General Meeting (PESGM)"
+  details: "pp. 1–5"
+
+- type: conference
+  year: 2020
+  title: "An improved analytical probabilistic load flow method with GMM models of correlated DER generation"
+  authors: "M. Yuan, Y. Chen, H. Guan, S. Shi, X. Wei, B. Li"
+  venue: "2020 IEEE Sustainable Power and Energy Conference (iSPEC)"
+  details: "pp. 73–78"
+
+- type: conference
+  year: 2019
+  title: "Real-time detecting false data injection attacks based on spatial and temporal correlations"
+  authors: "B. Li, Y. Chen, S. Huang, S. Mei, Z. Wang, J. Li"
+  venue: "2019 IEEE Power & Energy Society General Meeting (PESGM)"
+  details: "pp. 1–5"
+
+- type: conference
+  year: 2019
+  title: "An FCL optimal configuration method for reducing the risk of successive commutation failure in MI-HVDC systems"
+  authors: "B. Li, S. Huang, K. Zheng, S. Qiao, H. Peng, L. Zhu"
+  venue: "2019 IEEE PES Innovative Smart Grid Technologies Europe (ISGT-Europe)"
+  details: "pp. 1–5"
