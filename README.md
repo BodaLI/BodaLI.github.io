@@ -65,11 +65,12 @@ Settings > Pages and create the DNS records GitHub shows there.
   the site sets no cookies, so no cookie banner is needed.
 - The busbar animation runs once when it scrolls into view and is skipped for visitors who
   prefer reduced motion.
-- The archive has a keyword filter and prints cleanly as a CV-style list.
+- The archive has a keyword filter and prints cleanly.
 
 ## What stays off this site
 
 Only information that is already public goes here: the LinkedIn profile, Google Scholar,
 ABB's own publications, and granted or published patents. Internal project names, customers,
 unpublished patent applications, papers under review, internal metrics and contact details
-other than the public email stay out. See `CLAUDE.md`.
+other than the public email stay out. There are no PDF or CV downloads: the pages themselves are
+the up-to-date record, and the build stops if a PDF, CV or Google Drive link appears. See `CLAUDE.md`.

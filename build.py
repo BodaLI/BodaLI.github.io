@@ -202,8 +202,31 @@ def build() -> None:
     if profile["site"].get("domain"):
         (OUT / "CNAME").write_text(profile["site"]["domain"] + "\n", encoding="utf-8")
 
+    check_output()
+
     c = ctx["counts"]
     print(f"Built _site/ — {c['publications']} publications, {c['patents']} patents, {len(selected)} selected items.")
+
+
+BANNED_LINK = re.compile(r'href="[^"]*(\.pdf\b|drive\.google\.com|docs\.google\.com)[^"]*"', re.I)
+BANNED_TEXT = re.compile(r">[^<]*\b(CV|curriculum vitae|r[ée]sum[ée])\b[^<]*<", re.I)
+
+
+def check_output() -> None:
+    """The site itself is the CV: no PDFs, no CV/résumé downloads, no Google Drive files."""
+    problems = []
+    for f in OUT.rglob("*"):
+        if f.suffix.lower() in (".pdf", ".doc", ".docx"):
+            problems.append(f"{f.relative_to(OUT)}: document files are not published on this site")
+        if f.suffix == ".html":
+            text = f.read_text(encoding="utf-8")
+            for m in BANNED_LINK.finditer(text):
+                problems.append(f"{f.relative_to(OUT)}: link to a PDF or Drive file ({m.group(0)[:80]})")
+            for m in BANNED_TEXT.finditer(text):
+                problems.append(f"{f.relative_to(OUT)}: mentions a CV/résumé ({m.group(0)[:80]})")
+    if problems:
+        shutil.rmtree(OUT)
+        raise DataError("\n  - " + "\n  - ".join(problems))
 
 
 def serve() -> None:
