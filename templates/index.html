@@ -8,9 +8,8 @@
         <p class="hero-lede">{{ p.hero.lede }}</p>
         <p class="hero-background">{{ p.hero.background }}</p>
         <p class="hero-actions">
-          <a class="button" href="mailto:{{ p.person.email }}">Email me</a>
 {% for l in p.links %}
-          <a class="text-link" href="{{ l.url }}" rel="me">{{ l.label }}</a>
+          <a class="{{ 'button' if loop.first else 'text-link' }}" href="{{ l.url }}" rel="me">{{ l.label }}</a>
 {% endfor %}
         </p>
       </div>
@@ -104,7 +103,6 @@
       <h2 id="contact-title" class="band-title">{{ p.contact.title }}</h2>
       <div class="contact">
         <p>{{ p.contact.text }}</p>
-        <p class="contact-email"><a href="mailto:{{ p.person.email }}">{{ p.person.email }}</a></p>
         <ul class="contact-links">
 {% for l in p.links %}
           <li><a href="{{ l.url }}" rel="me">{{ l.label }}</a></li>

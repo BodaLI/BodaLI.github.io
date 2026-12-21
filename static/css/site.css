@@ -226,8 +226,6 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.0
 .about-facts { color: var(--muted); font-size: var(--step--1); }
 
 .contact p { max-width: 58ch; }
-.contact-email { margin-top: 0.75rem; }
-.contact-email a { font-family: var(--display); font-weight: 600; font-size: var(--step-3); line-height: 1.1; word-break: break-word; }
 .contact-links { display: flex; gap: 1.5rem; margin-top: 1rem; }
 .contact-links a { font-family: var(--display); font-weight: 500; font-size: var(--step-1); }
 

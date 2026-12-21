@@ -72,5 +72,5 @@ Settings > Pages and create the DNS records GitHub shows there.
 Only information that is already public goes here: the LinkedIn profile, Google Scholar,
 ABB's own publications, and granted or published patents. Internal project names, customers,
 unpublished patent applications, papers under review, internal metrics and contact details
-other than the public email stay out. There are no PDF or CV downloads: the pages themselves are
+(including any email address) stay out. There are no PDF or CV downloads: the pages themselves are
 the up-to-date record, and the build stops if a PDF, CV or Google Drive link appears. See `CLAUDE.md`.

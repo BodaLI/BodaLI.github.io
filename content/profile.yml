@@ -14,7 +14,6 @@ person:
   name: "Boda Li"
   role: "Senior Technical Advisor, ABB Electrification Smart Power"
   location: "Rhine-Neckar region, Germany"
-  email: "davidlee95th@gmail.com"
   languages: "English, Chinese"
   portrait: "boda-li-portrait"
   portrait_alt: "Portrait of Boda Li"
@@ -148,4 +147,4 @@ about:
 
 contact:
   title: "Contact"
-  text: "Email is the quickest way to reach me. I am also on LinkedIn."
+  text: "LinkedIn is the best way to reach me."

@@ -12,7 +12,7 @@ This is Boda Li's public, business-facing personal website. Read `README.md` for
    - internal ABB project names or code names, customer names, business unit acronyms,
      internal metrics (number of invention disclosures, reports, budgets);
    - unpublished patent applications or papers that are submitted or under review;
-   - phone number, home address, work email, salary or HR details;
+   - phone number, home address, any email address (work or private), salary or HR details;
    - anything about other people beyond their name as a co-author or inventor.
    When unsure, leave it out and ask.
 3. No PDFs, no CV or résumé links, no Google Drive files. The site itself is kept current
